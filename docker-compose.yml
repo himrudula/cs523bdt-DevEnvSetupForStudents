@@ -41,7 +41,7 @@ services:
 
   # 4. Main Big Data Service (Professor's custom image)
   cs523bdt-lab:
-    image: mmukadam/cs523bdt-lab:v4.0
+    image: mmukadam/cs523bdt-lab:v5.0
     container_name: cs523bdt-lab
     hostname: localhost
     depends_on:
@@ -54,6 +54,7 @@ services:
       - "9870:9870"   # HDFS UI
       - "8088:8088"   # YARN UI
       - "10000:10000" # Hive JDBC
+      - "9083:9083"   # Hive Metastore
       - "16010:16010" # HBase Master UI
       - "4040:4040"   # Spark UI
     volumes:
